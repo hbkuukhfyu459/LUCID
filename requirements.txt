@@ -1,0 +1,34 @@
+# LUCID 推理与应用验证 —— Python 依赖
+# 建议 Python 3.8+，GPU 环境可选（CUDA 仅用于加速）
+
+# 核心数值与图像处理
+numpy
+scipy
+pandas
+opencv-python
+scikit-image
+imageio
+tifffile
+Pillow
+matplotlib
+seaborn
+
+# 深度学习（DS-Cellpose 分割 + YOLOv5 脂滴检测）
+torch
+torchvision
+tqdm
+
+# 机器学习（PCA + MIL-XGBoosting 分类）
+scikit-learn
+xgboost
+shap
+
+# YOLOv5 依赖
+PyYAML
+requests
+
+# 预处理辅助（subtracts_backgroud.py 使用）
+cv2-rolling-ball
+
+# 数值编译（utils/utils.py 的 @njit 装饰器）
+numba
