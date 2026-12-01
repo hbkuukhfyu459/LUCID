@@ -1,6 +1,6 @@
 # LUCID — Lipid-featured Urine Cytology with Intelligent Detection
 
-本仓库是论文 **《LUCID: Lipid-featured Urine Cytology with Intelligent Detection for Non-Invasive Early Diagnosis of Bladder Cancer》**（投稿 *Cell Reports Physical Science*）的**模型推理与应用验证**阶段代码，供期刊 online 发布与论文方法复现使用。
+本仓库是论文 **《LUCID: Lipid-featured Urine Cytology with Intelligent Detection for Non-Invasive Early Diagnosis of Bladder Cancer》**的**模型推理与应用验证**阶段代码，供期刊 online 发布与论文方法复现使用。
 
 LUCID 是一个无标记的分子细胞学框架：通过对尿液脱落细胞（UECs）进行双色受激拉曼散射（SRS）成像，结合可解释人工智能，实现膀胱癌（BCa）的非侵入性早期诊断。整个流程为：
 
